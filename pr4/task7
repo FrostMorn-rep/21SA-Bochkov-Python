@@ -1,0 +1,3 @@
+seat = int(input())
+coupe = (seat - 1) // 4 + 1
+print(coupe)
