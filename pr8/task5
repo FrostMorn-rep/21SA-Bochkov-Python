@@ -1,0 +1,15 @@
+n = int(input())
+
+max_first = 0
+max_second = 0
+
+for _ in range(n):
+    num = int(input())
+    if num > max_first:
+        max_second = max_first
+        max_first = num
+    elif num > max_second:
+        max_second = num
+
+print(max_first)
+print(max_second)
