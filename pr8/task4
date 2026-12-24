@@ -1,0 +1,8 @@
+population = float(input())
+percent = float(input())
+days = int(input())
+
+
+for day in range(1, days + 1):
+    print(f"{day} {population}")
+    population += population * (percent / 100)
